@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes driftCloud {
+  0% {
+    transform: translateX(-18px);
+  }
+  50% {
+    transform: translateX(18px);
+  }
+  100% {
+    transform: translateX(-18px);
+  }
+}
+
+@keyframes driveTractor {
+  0% {
+    transform: translateX(-16px);
+  }
+  50% {
+    transform: translateX(24px);
+  }
+  100% {
+    transform: translateX(-16px);
+  }
+}
+
+@keyframes swayCrop {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+.animate-cloud-slow {
+  animation: driftCloud 14s ease-in-out infinite;
+}
+
+.animate-tractor-slow {
+  animation: driveTractor 12s ease-in-out infinite;
+}
+
+.animate-crop-sway {
+  transform-origin: bottom center;
+  animation: swayCrop 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cloud-slow,
+  .animate-tractor-slow,
+  .animate-crop-sway {
+    animation: none !important;
+  }
+}
+
+.leaflet-container {
+  font-family: "Inter", "Noto Sans Telugu", system-ui, sans-serif;
+  z-index: 1;
+}
+
+@media print {
+  body {
+    background: white !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+}

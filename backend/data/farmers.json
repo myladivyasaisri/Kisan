@@ -1,0 +1,54 @@
+{
+  "56af816729f5525211a3c73189f1228a0864fcf0efecd2f106558f6108c6bae4": {
+    "mobile_hash": "56af816729f5525211a3c73189f1228a0864fcf0efecd2f106558f6108c6bae4",
+    "farmer_id": "FRM-2CF4F6",
+    "name": "రామయ్య",
+    "address": "తెనాలి, గుంటూరు",
+    "district": "",
+    "state": "",
+    "pincode": "",
+    "mobile_masked": "+91-90XXX-X1111",
+    "language_preference": "te",
+    "created_at": "2026-12-11T17:24:28.941912+00:00",
+    "updated_at": "2026-12-11T17:24:28.941912+00:00"
+  },
+  "fa8b0ef9afb7a79f6b8dcb688ac9eb6b2be822b15df1ea9b3b1b57d04337aa8a": {
+    "mobile_hash": "fa8b0ef9afb7a79f6b8dcb688ac9eb6b2be822b15df1ea9b3b1b57d04337aa8a",
+    "farmer_id": "FRM-32B63B",
+    "name": "లోకేష్",
+    "address": "హైదరాబాద్",
+    "district": "",
+    "state": "",
+    "pincode": "",
+    "mobile_masked": "+91-90XXX-X9441",
+    "language_preference": "te",
+    "created_at": "2026-12-11T17:30:40.775108+00:00",
+    "updated_at": "2026-12-11T17:30:40.775108+00:00"
+  },
+  "a24540b77cf07cd975050acae77639ac5622fe577bcfcb0f1e411d426a7a6476": {
+    "mobile_hash": "a24540b77cf07cd975050acae77639ac5622fe577bcfcb0f1e411d426a7a6476",
+    "farmer_id": "FRM-2FA9D6",
+    "name": "చరిత",
+    "address": "Chilakaluripet",
+    "district": "Chilakaluripet Mandal",
+    "state": "Andhra Pradesh",
+    "pincode": "",
+    "mobile_masked": "+91-78XXX-X1230",
+    "language_preference": "te",
+    "created_at": "2026-12-11T18:29:24.966907+00:00",
+    "updated_at": "2026-12-11T18:29:24.966907+00:00"
+  },
+  "84b84caa98710a6b61a89c16db7f342d601bd6fc6c4852476e6f68e8605c8e8e": {
+    "mobile_hash": "84b84caa98710a6b61a89c16db7f342d601bd6fc6c4852476e6f68e8605c8e8e",
+    "farmer_id": "FRM-B2CA71",
+    "name": "దివ్య",
+    "address": "Repalle",
+    "district": "Repalle Mandal",
+    "state": "Andhra Pradesh",
+    "pincode": "",
+    "mobile_masked": "+91-83XXX-X1110",
+    "language_preference": "te",
+    "created_at": "2026-12-11T18:39:22.118187+00:00",
+    "updated_at": "2026-12-11T18:39:22.118187+00:00"
+  }
+}
