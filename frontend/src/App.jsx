@@ -17,7 +17,7 @@ import {
   saveLastAnalysis,
 } from "./utils/offlineStore";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
+const API_BASE = "https://kisanroute-ai-backend.onrender.com";
 
 export default function App() {
   const navigate = useNavigate();
